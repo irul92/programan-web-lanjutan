@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <Title>Memasukkan input bilangan</Title>
+    </head>
+<body>
+    <form Name="form_kakulator"
+    <h1><br>memasukkan data lewat keyboard</h1>
+    <pre>
+        bilangan pertama :<input type="text" size="11" name="bilangan1">
+        bilangan kedua : <input type="text" size="11" name="bilangan2">
+    </pre>
+    <input type="button" value="jumlahkan" onclick="jumlah()">
+    <input type="button" value="pembagian" onclick="pembagian()">
+    <input type="button" value="pengurangan" onclick="pengurangan()">
+    <input type="button" value="perkalian" onclick="perkalian()">
+    <input type="reset" value="ulang">
+    </form>
+    <script language="javascript">
+    function jumlah(){
+        var bil1= parseFloat(document.form_kakulator.bilangan1.value);
+        if (isNaN(bil1))
+            bil1 =0.0;
+        var bil2=parseFloat(document.form_kakulator.bilangan2.value);
+        if (isNaN(bil2))
+            bil2=0.0;
+        var hasil =bil1 + bil2 ;
+        alert("hasil penjumlahan ="+hasil);
+        }
+    function perkalian(){
+        var bil1= parseFloat(document.form_kakulator.bilangan1.value);
+        if (isNaN(bil1))
+            bil1 =0.0;
+        var bil2=parseFloat(document.form_kakulator.bilangan2.value);
+        if (isNaN(bil2))
+            bil2=0.0;
+        var hasil =bil1 * bil2 ;
+        alert("hasil perkalian ="+hasil);
+        }
+    function pembagian(){
+        var bil1= parseFloat(document.form_kakulator.bilangan1.value);
+        if (isNaN(bil1))
+            bil1 =0.0;
+        var bil2=parseFloat(document.form_kakulator.bilangan2.value);
+        if (isNaN(bil2))
+            bil2=0.0;
+        var hasil =bil1 / bil2 ;
+        alert("hasil pembagian ="+hasil);
+        }
+    function pengurangan(){
+        var bil1= parseFloat(document.form_kakulator.bilangan1.value);
+        if (isNaN(bil1))
+            bil1 =0.0;
+        var bil2=parseFloat(document.form_kakulator.bilangan2.value);
+        if (isNaN(bil2))
+            bil2=0.0;
+        var hasil =bil1 - bil2 ;
+        alert("hasil pengurangan ="+hasil);
+        }
+    
+    </script>
+</body>
+</html>
